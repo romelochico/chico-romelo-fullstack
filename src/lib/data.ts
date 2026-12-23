@@ -264,6 +264,41 @@ export const NEWS = [
 // ── Press photos ───────────────────────────────────────────────────────────
 export const PRESS_PHOTOS: PressPhoto[] = [
   {
+    src: '/uploads/almada_26_banda_almada.webp',
+    jpg: '/uploads/almada_26_banda_almada.jpg',
+    alt: 'Chico Romelo ao vivo em Almada',
+    cap: 'chico romelo · feliz almada 26',
+    download: 'Chico-Romelo-Almada-2026-banda.jpg',
+  },
+  {
+    src: '/uploads/almada_26_dan_gab.webp',
+    jpg: '/uploads/almada_26_dan_gab.jpg',
+    alt: 'Danillo Vieira e Gabriel Almeida ao vivo em Almada',
+    cap: 'danillo e gabriel · almada',
+    download: 'Chico-Romelo-Almada-2026-Danillo-Gabriel.jpg',
+  },
+  {
+    src: '/uploads/almada_26_palco_1.webp',
+    jpg: '/uploads/almada_26_palco_1.jpg',
+    alt: 'Chico Romelo em apresentação ao vivo',
+    cap: 'chico romelo · feliz almada 26',
+    download: 'Chico-Romelo-Almada-2026-palco.jpg',
+  },
+  {
+    src: '/uploads/almada_26_percussao.webp',
+    jpg: '/uploads/almada_26_percussao.jpg',
+    alt: 'Percussionistas da banda ao vivo em Almada',
+    cap: 'muri, tuila e gisella · almada',
+    download: 'Chico-Romelo-Almada-2026-percussao.jpg',
+  },
+  {
+    src: '/uploads/almada_26_traj_gab.webp',
+    jpg: '/uploads/almada_26_traj_gab.jpg',
+    alt: 'Gabriel Almeida ao vivo em Almada',
+    cap: 'gabriel e wevertton· almada',
+    download: 'Chico-Romelo-Almada-2026-Gabriel.jpg',
+  },
+  {
     src: '/uploads/_MG_2808.webp',
     jpg: '/uploads/_MG_2808.jpg',
     alt: 'Marcus ao vivo',
@@ -277,13 +312,7 @@ export const PRESS_PHOTOS: PressPhoto[] = [
     cap: 'backstage · 2025',
     download: 'Chico-Romelo-backstage-2025.jpg',
   },
-  {
-    src: '/uploads/_MG_2546.webp',
-    jpg: '/uploads/_MG_2546.jpg',
-    alt: 'Banda completa',
-    cap: 'banda completa · ao vivo',
-    download: 'Chico-Romelo-banda-completa.jpg',
-  },
+
   {
     src: '/uploads/banda_final_avante.webp',
     jpg: '/uploads/banda_final_avante.jpg',
